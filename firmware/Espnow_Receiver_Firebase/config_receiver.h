@@ -1,12 +1,12 @@
 #pragma once
 
 // WiFi
-#define WIFI_SSID "Galaxy M15 5G A1F9"
-#define WIFI_PASSWORD "12345679"
+#define WIFI_SSID "removed"
+#define WIFI_PASSWORD "removed"
 
 // Firebase
-#define FIREBASE_HOST "greenhouse-v2-97c9e-default-rtdb.firebaseio.com"
-#define FIREBASE_AUTH "evkNoNfNzQvRqoJUL84vXEFwrHKEXxtLZDwo4gsU"
+#define FIREBASE_HOST "removed"
+#define FIREBASE_AUTH "removed"
 
 // Settings
 #define TIME_OFFSET 19800 
